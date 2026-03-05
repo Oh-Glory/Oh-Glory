@@ -35,3 +35,4 @@ Nigeria
 
 ## 📫 Contact
 - GitHub: https://github.com/Oh-Glory
+- email: jamesohglory@gmail.com
