@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm James Glory 👋
 
-<!--
-**Oh-Glory/Oh-Glory** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Engineer | Laravel & API Architecture | Building scalable SaaS platforms, business systems, and application solutions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+I am a backend engineer specializing in building scalable systems and RESTFUL APIs using Laravel.  
+I focus on developing SaaS platforms, business automation tools, and digital solutions that solve real-world problems.
+
+---
+
+## 🛠 Tech Stack
+- PHP
+- Laravel
+- MySQL
+- REST APIs
+- Redis
+- Git
+
+---
+
+## 📌 Current Focus
+- Building scalable backend systems
+- Designing RESTful APIs
+- Developing SaaS applications
+- Solving real business problems with technology
+
+---
+
+## 🌍 Location
+Nigeria
+
+---
+
+## 📫 Contact
+- GitHub: https://github.com/Oh-Glory
